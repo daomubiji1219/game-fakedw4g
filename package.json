@@ -1,0 +1,20 @@
+{
+  "name": "counter-page",
+  "version": "1.0.0",
+  "description": "A static web page with a title and a counter button, built with plain front-end code and no build step.",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "counter",
+    "static",
+    "html"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
